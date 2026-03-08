@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Safety Plan | GBV Support Rwanda</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true">🫶</div>
+        <div class="brand__text">
+          <div class="brand__name">GBV Support Rwanda</div>
+          <div class="brand__tag">Safety • Support • Confidentiality</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+        <ul id="navMenu" class="nav__menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="get-help.html">Get Help Now</a></li>
+          <li><a href="report.html">Report</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="safety-plan.html" aria-current="page">Safety Plan</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--ghost" id="quickExitBtn" title="Quick Exit">Quick Exit</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Safety Plan</h1>
+    <p class="lead">A safety plan is a set of steps you choose to reduce risk and increase support. Use what fits your situation.</p>
+
+    <section class="section">
+      <h2>1) If you need to leave quickly</h2>
+      <div class="card">
+        <ul class="list">
+          <li>Identify a safe place you can go (friend, relative, neighbor, public place).</li>
+          <li>Keep essential items ready if possible: ID, phone, charger, money, medication.</li>
+          <li>Teach children (if any) how to call for help and where to go.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <h2>2) Privacy & digital safety</h2>
+      <div class="card">
+        <ul class="list">
+          <li>Use a private/incognito window if available.</li>
+          <li>Clear browser history and downloads after use.</li>
+          <li>Turn off location sharing if it puts you at risk.</li>
+          <li>Consider using a trusted device when seeking help.</li>
+        </ul>
+        
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>3) People who can help</h2>
+      <div class="card">
+        <p>Write down 2–3 trusted contacts you can call or message.</p>
+        <form id="planForm">
+          <div class="grid grid--2">
+            <div>
+              <label class="label">Trusted person #1</label>
+              <input class="input" name="p1" placeholder="Name + phone" />
+            </div>
+            <div>
+              <label class="label">Trusted person #2</label>
+              <input class="input" name="p2" placeholder="Name + phone" />
+            </div>
+          </div>
+          <label class="label">Safe place to go</label>
+          <input class="input" name="safeplace" placeholder="Where you can go quickly" />
+          <button class="btn" type="submit">Save locally</button>
+          <p id="planSaved" class="small muted" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Emergency numbers</h2>
+      <div class="card">
+        <ul class="list">
+          <li><strong>112</strong> — Emergency</li>
+          <li><strong>912</strong> — Ambulance</li>
+          <li><strong>114</strong> — Health services</li>
+          <li><strong>116</strong> — Child helpline</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      
+    </div>
+  </footer>
+</body>
+</html>

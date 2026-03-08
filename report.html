@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Report | GBV Support Rwanda</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true">🫶</div>
+        <div class="brand__text">
+          <div class="brand__name">GBV Support Rwanda</div>
+          <div class="brand__tag">Safety • Support • Confidentiality</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+        <ul id="navMenu" class="nav__menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="get-help.html">Get Help Now</a></li>
+          <li><a href="report.html" aria-current="page">Report</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="safety-plan.html">Safety Plan</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--ghost" id="quickExitBtn" title="Quick Exit">Quick Exit</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Report (survivor-centered)</h1>
+
+    <div class="card card--alert">
+      <h2>First: choose what feels safest</h2>
+      <p>
+        Reporting is a personal choice. If reporting increases your risk, consider getting help and a safety plan first.
+      </p>
+      <div class="btnrow">
+        <a class="btn btn--secondary" href="safety-plan.html">Safety planning</a>
+        <a class="btn" href="get-help.html">Get help now</a>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2>Options you can consider</h2>
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Emergency response</h3>
+          <p>Call <strong>112</strong> if you’re in danger.</p>
+        </div>
+        <div class="card">
+          <h3>Health facility / IOSC</h3>
+          <p>
+            You can go to a hospital/health center for medical care, documentation, and referrals.
+            Ask about GBV services / Isange One Stop Center support.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Child protection</h3>
+          <p>For children, call <strong>116</strong> (Child Helpline).</p>
+        </div>
+        <div class="card">
+          <h3>Health information</h3>
+          <p>Call <strong>114</strong> for health services guidance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Documenting what happened (if safe)</h2>
+      <div class="card">
+        <ul class="list">
+          <li>Write down date/time, location, and what happened (even short notes help).</li>
+          <li>Keep any messages, screenshots, photos, or medical documents in a safe place.</li>
+          <li>If injuries exist, seek medical care as soon as possible.</li>
+        </ul>
+        <p class="small muted">
+          Only collect evidence if it doesn’t put you in danger.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Anonymous message (demo)</h2>
+      <div class="card">
+        <p class="small muted">
+          This form is a <strong>demo</strong> and does not send data anywhere (works offline).
+          For a real deployment, you’d connect it to a secure service and include consent + privacy policies.
+        </p>
+        <form id="demoForm">
+          <label class="label">Message (what support do you need?)</label>
+          <textarea class="textarea" name="message" rows="5" placeholder="Example: I need help finding a nearby service and safety advice."></textarea>
+
+          <div class="grid grid--2">
+            <div>
+              <label class="label">Preferred contact method (optional)</label>
+              <input class="input" name="contact" placeholder="Phone / WhatsApp / none" />
+            </div>
+            <div>
+              <label class="label">District/Area (optional)</label>
+              <input class="input" name="area" placeholder="e.g., Kigali / Musanze / ..." />
+            </div>
+          </div>
+
+          <button class="btn" type="submit">Save locally</button>
+          <p id="demoSaved" class="small muted" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      
+    </div>
+  </footer>
+</body>
+</html>
